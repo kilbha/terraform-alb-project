@@ -1,4 +1,5 @@
 resource "aws_security_group" "kilbha_sg" {
+  name   = "kilbha_sg"
   vpc_id = aws_vpc.kilbha_vpc.id
   tags = {
     Name = "kilbha_sg"

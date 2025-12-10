@@ -19,9 +19,25 @@ variable "availability_zone_1a" {
 }
 
 variable "availability_zone_1b" {
-  default = "us-east-1a"
+  default = "us-east-1b"
 }
 
 variable "internet" {
   default = "0.0.0.0/0"
+}
+
+variable "ami_id_ubuntu_24_04" {
+  default = "ami-0ecb62995f68bb549"
+}
+
+variable "instance_type_t3_micro" {
+  default = "t3.micro"
+}
+
+variable "key_par_aws_prod" {
+  default = "aws-prod"
+}
+
+variable "load_balancer_type_app" {
+  default = "application"
 }
