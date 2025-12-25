@@ -35,9 +35,13 @@ variable "instance_type_t3_micro" {
 }
 
 variable "key_par_aws_prod" {
-  default = "aws-prod"
+  default = "rama-sobha-n-viriginia"
 }
 
 variable "load_balancer_type_app" {
   default = "application"
+}
+
+variable "load_balancer_type_network" {
+  default = "network"
 }
